@@ -1,27 +1,31 @@
 print("your choice")
-print("add (+)")
-print("sub(-)")
-print("mult(*)")
-print("div(/)")
+print("For Addition Enter:- sum")
+print("For Subtraction Enter:- sub")
+print("For Multiplication Enter:- mult ")
+print("For Division Enter:- div")
 
-ch=input("enter your choice:")
+ch=input("enter your choice:- ")
 
 if ch=="sum":
-   a= input("enter a")
-   b= input("enter b")
-   c=a+b
+    a= int(input("enter a:- "))
+    b= int(input("enter b:- "))
+    c=a+b
+    print(c)  
 
 elif ch=="sub":
-   a= input("enter a")
-   b= input("enter b")
-   c=a-b
+    a= int(input("enter a:- "))
+    b= int(input("enter b:- "))
+    c=a-b
+    print(c)
 
 elif ch=="mult":
-    a= input("enter a")
-    b= input("enter b")
+    a= int(input("enter a:- "))
+    b= int(input("enter b:- "))
     c=a*b
+    print(c)
 
 elif ch=="div":
-   a= input("enter a")
-   b= input("enter b")
-   c=a/b
+    a= int(input("enter a:- "))
+    b= int(input("enter b:- "))
+    c=a/b
+    print(c)
