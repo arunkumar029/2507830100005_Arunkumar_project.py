@@ -7,7 +7,7 @@ category = int(input("Select User Category (1: Student, 2: Faculty/Staff): "))
 
 # Variables
 base_fee = 0
-discount = 0
+discount = 
 parking_fee = 0
 peak_surcharge = 0
 electricity_bill = 0
